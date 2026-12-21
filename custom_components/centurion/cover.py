@@ -1,6 +1,6 @@
 import logging
 import requests
-from homeassistant.components.cover import CoverEntity
+from homeassistant.components.cover import CoverEntity, CoverEntityFeature
 from homeassistant.const import STATE_CLOSED, STATE_OPEN, STATE_OPENING, STATE_CLOSING
 from .const import DOMAIN, CONF_IP_ADDRESS, CONF_API_KEY
 
@@ -36,8 +36,11 @@ class CenturionGarageDoor(CoverEntity):
 
     @property
     def supported_features(self):
-        # OPEN, CLOSE, STOP
-        return 7
+        return (
+            CoverEntityFeature.OPEN
+            | CoverEntityFeature.CLOSE
+            | CoverEntityFeature.STOP
+        )
 
     def update(self):
         try:

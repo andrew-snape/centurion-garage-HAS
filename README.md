@@ -2,6 +2,10 @@
 
 A custom integration for controlling Centurion smart garage doors and accessories via the local API.
 
+**What's new in 0.9.7:**
+- Works with current versions of Home Assistant again (setup failed since the old setup call was removed)
+- The Stop button now works
+
 **What's new in 0.9.6:**  
 - State for lamp, vacation, and door syncs automatically from controller API
 - Entity icons and device info

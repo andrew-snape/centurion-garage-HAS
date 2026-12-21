@@ -1,5 +1,3 @@
-import asyncio
-
 from .const import DOMAIN
 
 PLATFORMS = ["cover", "switch"]
